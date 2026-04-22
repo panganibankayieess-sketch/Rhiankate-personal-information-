@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rhian</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Quicksand', sans-serif;
+background: linear-gradient(135deg, #cdb4db, #d9c2ff, #b8c0ff, #e0bbe4, #f3e8ff);
+}
+
+
+h1 {
+    font-size: 44px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    opacity: 0.9;
+}
+
+
+.image-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+
+.img-card {
+    width: 300px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.img-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ffb3d6;
+}
+
+
+.img-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.img-card:hover img {
+    transform: scale(1.15);
+}
+
+
+.desc {
+    padding: 12px;
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    background: rgba(255,255,255,0.15);
+}
+
+
+.menu {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+}
+
+.menu-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 12px 16px;
+
+    font-size: 16px;
+    font-weight: 600;
+    min-width: 130px;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #ffb3d6;
+}
+
+.card a {
+    text-decoration: none;
+    color: white;
+}
+
+
+@media (max-width: 600px) {
+    .menu-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img-card {
+        width: 90%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+    <div class="menu-row">
+        <div class="card"><a href="index.html">Home Page</a></div>
+        <div class="card"><a href="about.html">About Me</a></div>
+        <div class="card"><a href="socmed.html">Contacts and Socmed</a></div>
+    <div class="menu-row">
+        <div class="card"><a href="envi.html">My Environment</a></div>
+        <div class="card"><a href="goals.html">My Goals</a></div>
+        <div class="card"><a href="future.html">My Future Me</a></div>
+        <div class="card"><a href="logo.html">My Brand,My Logo</div>
+        <div class="card"><a href="street.html">My Street Photography</a></div>
+        <div class="card"><a href="ty.html">Thank You</a></div>
+    </div>
+
+</div>
+
+
+
+<div class="image-section">
+
+    
+    <div class="img-card">
+        <div class="desc">
+<p><b>Name:</b>Rhian kate Z. Panganiban</p>
+<p><b>Age:</b>18 years old</p>
+<p><b>Sex:</b> Female</p>
+<p><b>Date of Birth:</b> September 30, 2007</p>
+<p><b>Place of Birth:</b>San Mateo Rizal</p>
+<p><b>Address:</b> Jones St. Ph2 Ext.Dulongbayan, San Mateo, Rizal</p>
+<br><br>
+<b>
+I am a kind and dedicated person who always tries to do my best in everything I do. I may not be perfect, but I am willing to learn and improve every day. I value honesty, respect, and staying positive even when things get difficult. I keep moving forward because I believe my efforts will help me reach my dreams.</b> </div>
+    </div>
+
+   <div class="img-card">
+        <img src="k.jpeg" alt="Image 2">
+      <div class="desc"></div>
+    </div>
+ 
+       <div class="img-card">
+        <img src="r.jpeg" alt="Image 2">
+      <div class="desc"></div>
+    </div>
+
+</body>
+</html>
